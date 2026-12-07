@@ -43,7 +43,7 @@
             <div class="direktur-foto">
 
                 <img
-                    src="{{ asset('img/direksi/dr_sutanto.svg') }}"
+                    src="{{ asset('img/direksi/dr_sutanto_new.svg') }}"
                     alt="dr. Sutanto"
                 >
 
@@ -127,7 +127,7 @@
             <div class="direksi-card">
 
                 <img
-                    src="{{ asset('img/direksi/dr_sutanto.svg') }}"
+                    src="{{ asset('img/direksi/dr_sutanto_new.svg') }}"
                     alt="dr. Sutanto"
                 >
 
@@ -177,7 +177,7 @@
             <div class="direksi-card">
 
                 <img
-                    src="{{ asset('img/direksi/dr_leslie_jane.svg') }}"
+                    src="{{ asset('img/direksi/dr_leslie_jane_new.svg') }}"
                     alt="drg. Leslie Jane DT, MPH"
                 >
 
@@ -227,7 +227,7 @@
             <div class="direksi-card">
 
                 <img
-                    src="{{ asset('img/direksi/heru_tri.svg') }}"
+                    src="{{ asset('img/direksi/heru_tri_new.svg') }}"
                     alt="Heru Tri Subagyo, S.Sos, MM"
                 >
 
