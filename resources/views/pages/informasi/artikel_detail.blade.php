@@ -12,7 +12,7 @@
     <meta property="og:url" content="{{ url()->current() }}">
     <meta property="og:site_name" content="RSUP Surakarta">
 
-    <meta property="og:image" content="{{ asset('storage/' . $article->thumbnail) }}">
+    <meta property="og:image" content="{{ asset('storage/'.$article->thumbnail)}}">
     <meta property="og:image:secure_url" content="{{ asset('storage/' . $article->thumbnail) }}">
     <meta property="og:image:alt" content="{{ $translation->title }}">
     <meta property="og:image:width" content="1200">
@@ -25,7 +25,7 @@
               ? Str::limit(strip_tags($translation->excerpt), 160)
               : Str::limit(strip_tags($translation->content), 160) }}">
 
-        <meta name="twitter:image" content="{{ asset('storage/' . $article->thumbnail) }}">
+        <meta name="twitter:image" content="{{ asset('storage/'.$article->thumbnail) }}">
         <meta name="twitter:image:alt" content="{{ $translation->title }}">
 
 @endsection
