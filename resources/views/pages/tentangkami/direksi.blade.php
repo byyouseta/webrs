@@ -43,8 +43,8 @@
             <div class="direktur-foto">
 
                 <img
-                    src="{{ asset('img/direksi/dr_sutanto_new.svg') }}"
-                    alt="dr. Sutanto"
+                    src="{{ asset('img/direksi/direktur.svg') }}"
+                    alt="dr. Andrian Widyanto, Sp.OG"
                 >
 
             </div>
@@ -52,11 +52,11 @@
             <div class="direktur-content">
 
                 <span>
-                    Plt. DIREKTUR UTAMA
+                    DIREKTUR UTAMA
                 </span>
 
                 <h2>
-                    dr. Sutanto
+                    dr. Andrian Widyanto, Sp.OG
                 </h2>
 
                 <p>
@@ -71,14 +71,14 @@
                     <button
                         type="button"
                         class="btn-direksi btn-pendidikan"
-                        onclick="openPendidikan('sutanto')"
+                        onclick="openPendidikan('andrian')"
                     >
                         <i class="fas fa-graduation-cap"></i>
                         Riwayat Pendidikan
                     </button>
 
                     <a
-                         href="{{ asset('storage/lhkpn/dr-sutanto.pdf') }}"
+                         href="{{ asset('storage/lhkpn/dr-andrian.pdf') }}"
                         target="_blank"
                         rel="noopener"
                         class="btn-direksi btn-lhkpn"
@@ -120,114 +120,13 @@
 
         <div class="direksi-grid">
 
-
-            {{-- =================================================
-                SUTANTO
-            ================================================= --}}
-            <div class="direksi-card">
-
-                <img
-                    src="{{ asset('img/direksi/dr_sutanto_new.svg') }}"
-                    alt="dr. Sutanto"
-                >
-
-                <div class="direksi-body">
-
-                    <h4>
-                        Direktur Pelayanan Medik,
-                        Keperawatan dan Penunjang
-                    </h4>
-
-                    <p>
-                        dr. Sutanto
-                    </p>
-
-
-                    <div class="direksi-actions">
-
-                        <button
-                            type="button"
-                            class="btn-direksi btn-pendidikan"
-                            onclick="openPendidikan('sutanto')"
-                        >
-                            <i class="fas fa-graduation-cap"></i>
-                            Pendidikan
-                        </button>
-
-                        <a
-                            href="{{ asset('storage/lhkpn/dr-sutanto.pdf') }}"
-                            target="_blank"
-                            rel="noopener"
-                            class="btn-direksi btn-lhkpn"
-                        >
-                            <i class="fas fa-file-pdf"></i>
-                            LHKPN
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-            {{-- =================================================
-                LESLIE JANE
-            ================================================= --}}
-            <div class="direksi-card">
-
-                <img
-                    src="{{ asset('img/direksi/dr_leslie_jane_new.svg') }}"
-                    alt="drg. Leslie Jane DT, MPH"
-                >
-
-                <div class="direksi-body">
-
-                    <h4>
-                        Direktur Perencanaan,
-                        Keuangan, Layanan, dan Operasional
-                    </h4>
-
-                    <p>
-                        drg. Leslie Jane DT, MPH
-                    </p>
-
-
-                    <div class="direksi-actions">
-
-                        <button
-                            type="button"
-                            class="btn-direksi btn-pendidikan"
-                            onclick="openPendidikan('leslie')"
-                        >
-                            <i class="fas fa-graduation-cap"></i>
-                            Pendidikan
-                        </button>
-
-                        <a
-                            href="{{ asset('storage/lhkpn/drg-leslie-jane.pdf') }}"
-                            target="_blank"
-                            rel="noopener"
-                            class="btn-direksi btn-lhkpn"
-                        >
-                            <i class="fas fa-file-pdf"></i>
-                            LHKPN
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
             {{-- =================================================
                 HERU
             ================================================= --}}
             <div class="direksi-card">
 
                 <img
-                    src="{{ asset('img/direksi/heru_tri_new.svg') }}"
+                    src="{{ asset('img/direksi/dir_sdmdiklit.svg') }}"
                     alt="Heru Tri Subagyo, S.Sos, MM"
                 >
 
@@ -269,6 +168,109 @@
                 </div>
 
             </div>
+
+
+            {{-- =================================================
+
+            ================================================= --}}
+            <div class="direksi-card">
+
+                <img
+                    src="{{ asset('img/direksi/dir_medik.svg') }}"
+                    alt="Dr. dr. Arifatul Khorida, MPH"
+                >
+
+                <div class="direksi-body">
+
+                    <h4>
+                        Direktur Pelayanan Medik,
+                        Keperawatan dan Penunjang
+                    </h4>
+
+                    <p>
+                        Dr. dr. Arifatul Khorida, MPH
+                    </p>
+
+
+                    <div class="direksi-actions">
+
+                        <button
+                            type="button"
+                            class="btn-direksi btn-pendidikan"
+                            onclick="openPendidikan('arifatul')"
+                        >
+                            <i class="fas fa-graduation-cap"></i>
+                            Pendidikan
+                        </button>
+
+                        <a
+                            href="{{ asset('storage/lhkpn/dr-arifatul.pdf') }}"
+                            target="_blank"
+                            rel="noopener"
+                            class="btn-direksi btn-lhkpn"
+                        >
+                            <i class="fas fa-file-pdf"></i>
+                            LHKPN
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            {{-- =================================================
+
+            ================================================= --}}
+            <div class="direksi-card">
+
+                <img
+                    src="{{ asset('img/direksi/dir_pklo.svg') }}"
+                    alt="Handry Mulyawan, SKM,MPH"
+                >
+
+                <div class="direksi-body">
+
+                    <h4>
+                        Direktur Perencanaan,
+                        Keuangan, Layanan, dan Operasional
+                    </h4>
+
+                    <p>
+                       Handry Mulyawan, SKM,MPH
+                    </p>
+
+
+                    <div class="direksi-actions">
+
+                        <button
+                            type="button"
+                            class="btn-direksi btn-pendidikan"
+                            onclick="openPendidikan('handry')"
+                        >
+                            <i class="fas fa-graduation-cap"></i>
+                            Pendidikan
+                        </button>
+
+                        <a
+                            href="{{ asset('storage/lhkpn/handry.pdf') }}"
+                            target="_blank"
+                            rel="noopener"
+                            class="btn-direksi btn-lhkpn"
+                        >
+                            <i class="fas fa-file-pdf"></i>
+                            LHKPN
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
 
         </div>
 
@@ -1062,7 +1064,7 @@ function openPendidikan(id)
     if (!data) {
 
         console.error(
-            'Data pendidikan tidak ditemukan:',
+            'Data pendidikan belum ditambahkan:',
             id
         );
 
