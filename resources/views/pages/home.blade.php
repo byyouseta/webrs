@@ -493,7 +493,11 @@
 
                     <div class="info-body">
 
-                        <a href="{{ route('artikel.detail', $article->translation->slug) }}">
+                      @if($article->translation && $article->translation->slug)
+                            <a href="{{ route('artikel.detail', $article->translation->slug) }}">
+                                Baca Selengkapnya
+                            </a>
+                        @endif
 
                                     <span class="tag">
                                         {{ ucfirst($article->type) }}
@@ -514,8 +518,8 @@
                          </a>
 
                           <!-- ACTION -->
-                                    <div class="article-actions">
-
+                           <div class="article-actions">
+                                     @if($article->translation && $article->translation->slug)
                                         <button type="button"
                                                 class="btn-share"
                                                 data-url="{{ route('artikel.detail', $article->translation->slug) }}"
@@ -529,9 +533,8 @@
                                                 title="Salin link">
                                             <i class="fas fa-link"></i>
                                         </button>
-
-                                    </div>
-
+                                    @endif
+                        </div>
                     </div>
 
                 </div>
